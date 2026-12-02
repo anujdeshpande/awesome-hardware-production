@@ -35,6 +35,7 @@ Blogs, RSS feeds, and one-off articles
 - [Dragon Innovation](https://www.dragoninnovation.com/dragon-standard-bom) - Google Sheets template on BOM format.
 - [IC Package types](https://eesemi.com/ic-package-types.htm) -  Comprehensive list of all types of packages.
 - [Indispensability of Good Documentation](https://www.youtube.com/watch?v=aV_a5KIogCc) - Talk about schematics and BOM for electronics manufacturing.
+- [PCB RFQ and Stackup Templates](https://github.com/kongkong6383-sudo/high-speed-pcb-rfq-stackup-templates) - Illustrative stackup and fabrication request templates.
 
 ## Design for Manufacturing
 
