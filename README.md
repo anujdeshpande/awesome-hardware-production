@@ -88,6 +88,7 @@ Learn from what other people have built.
 
 - [Better IoT](http://betteriot.org) - A community-led effort to make a free, accessible, open assessment tool to help  design better connected products.
 - [Checklist for PCB layout and schematic review](https://github.com/azonenberg/pcb-checklist) - An opensource design review checklist.
+- [EU C&I BESS Grid Reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) - Open technical reference datasets covering European commercial battery storage grid interconnection (VDE-AR-N 4105/4110), ADR Class 9 UN 3480/3481 transport, and EU CN 2026 battery compliance.
 - [Norms to design PCB](https://www.aldelta.com.co/blog-diseno-con-normas-y-certificaciones/normas-pcb-y-electronica/) - List of industry standards for PCB.
 - [OSHW Certification](https://certification.oshwa.org/process.html) - Guide to self-certify a product as OSHWA-compliant open source hardware
 
