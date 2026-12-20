@@ -6,10 +6,11 @@ List of awesome resources on the interwebs for going to production with a hardwa
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  
 
-- [Blogs, RSS feeds, and one-off articles](#blogs-rss-feeds-and-one-off-articles)
+- [General](#general)
 - [Components and Procurement](#components-and-procurement)
 - [Design for Manufacturing](#design-for-manufacturing)
 - [Device Firmware](#device-firmware)
+- [Online Stores](#online-stores)
 - [Shenzhen](#shenzhen)
 - [Teardowns](#teardowns)
 - [Testing and QA](#testing-and-qa)
@@ -25,6 +26,7 @@ Blogs, RSS feeds, and one-off articles
 - [Bolt VC](https://blog.bolt.io) - Blog about hardware products and engineering.
 - [Bunnie Huang](https://www.bunniestudios.com) - Blog posts on electronics and hardware.
 - [Crowd Supply Guide](https://www.crowdsupply.com/guide) - Guidelines on bringing a product from idea to shipping orders using crowdfunding.
+- [Haiba Kickstarter Shipping Calculator](https://hbgsc.com/en/guides/kickstarter-us-fulfillment/#cost-calculator) - Compares per-order costs for direct shipping from China and US warehouse fulfillment.
 - [Talk - How to Bring Your Project from Idea to Reality](https://www.youtube.com/watch?v=bh4mrjsIwoo) - Mitch Altman's talk from The Next HOPE(2010). Alternate [video link](https://www.youtube.com/watch?v=Ynhm-4XMusE) from BruCon (2010).
 - [List of difference between prototyping and production](https://gist.github.com/anujdeshpande/8e8d533d6bc16ab40667c85aff171768) - Gist of the series of tweets from boldport on prototyping vs production.
 - [Prototyping vs Production](https://twitter.com/boldport/status/727162444724985857) - Series of tweets describing the difference between hardware prototyping and production.
