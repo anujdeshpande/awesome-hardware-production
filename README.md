@@ -35,7 +35,6 @@ Blogs, RSS feeds, and one-off articles
 ## Components and Procurement
 
 - [China Factory RFQ Kit](https://github.com/sourcewithruan/china-factory-rfq-kit) - English-Chinese spec sheet, quote comparison table and sample checklist for small electronics orders.
-- [Dragon Innovation](https://www.dragoninnovation.com/dragon-standard-bom) - Google Sheets template on BOM format.
 - [IC Package types](https://eesemi.com/ic-package-types.htm) -  Comprehensive list of all types of packages.
 - [Indispensability of Good Documentation](https://www.youtube.com/watch?v=aV_a5KIogCc) - Talk about schematics and BOM for electronics manufacturing.
 - [PCB RFQ and Stackup Templates](https://github.com/kongkong6383-sudo/high-speed-pcb-rfq-stackup-templates) - Illustrative stackup and fabrication request templates.
@@ -68,7 +67,6 @@ E-Commerce websites for buying components.
 - [Misumi](https://www.misumi-ec.com) - Provider of fixed and configurable components for the manufacturing industry.
 - [Mouser](https://www.mouser.com/) - Online distributor of electronic components .
 - [RS Components](http://www.rs-online.com/) - Distributor of electronics and maintenance products.
-- [ICBOMS](https://icboms.com/) - Independent electronic components distributor and BOM line-matching platform with Shenzhen supply chain and worldwide DDP delivery.
 
 ## Shenzhen
 
