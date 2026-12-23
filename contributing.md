@@ -1,5 +1,15 @@
 # Contributing
 
+## What belongs here
+
+This list collects public knowledge about taking hardware to production: guides, talks, books, checklists, open tools and well-known distributors.
+
+- **No links to your own company.** Do not add your own factory, agency, service, store or product, or a page on its site. Resources that you wrote or maintain are fine only if they are freely available and not a funnel to your business; say so in the PR.
+- **No signup walls.** The linked resource must be readable or usable without creating an account, giving an email address or requesting a quote.
+- **Public knowledge only.** Prefer guides, data and tools that teach something to anyone. Directories, lead-generation pages and sales pages will be closed.
+
+Pull requests that break these rules are labelled `self-promotion` and closed.
+
 ## Steps
 
 1. Submit [a pull request](https://github.com/anujdeshpande/awesome-hardware-production/pulls) to add, remove or edit the list.
