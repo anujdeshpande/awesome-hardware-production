@@ -43,6 +43,7 @@ Blogs, RSS feeds, and one-off articles
 - [Design for Manufacturing Course](https://www.youtube.com/playlist?list=PLNTXUUIxHyNwrlAh2ZkaMTSBrgk86wC-a) -
 Online course on Design for Manufacturing.
 - [Fictiv's Injection Molding Video Series](https://www.youtube.com/playlist?list=PL6ocPzovL66GD4CJSIgXVFioP4xqDQj1J) - 4-part educational video series
+- [PCBA Partner Fabrication Toolkit](https://github.com/pcbapartner/pcba-fabrication-toolkit) - Open source KiCad plugin that exports Gerber and drill files, a BOM, a pick-and-place file and a pre-flight report for PCB assembly. Testing release for KiCad 10 on macOS.
 - [Plastic is Forever: Designing Tomu's Injection-Molded Case](https://www.youtube.com/watch?v=Br5Ieo8USIw) - Talk about things involved in injection moulding cases for electronics.
 - [DFM for Injection Molding : Star Rapid](https://www.starrapid.com/blog/dfm-improve-plastic-injection-molding/)
 
