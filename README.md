@@ -31,7 +31,7 @@ Blogs, RSS feeds, and one-off articles
 - [List of difference between prototyping and production](https://gist.github.com/anujdeshpande/8e8d533d6bc16ab40667c85aff171768) - Gist of the series of tweets from boldport on prototyping vs production.
 - [Prototyping vs Production](https://x.com/boldport/status/727162444724985857) - Series of tweets describing the difference between hardware prototyping and production.
 - [Scope of Work](https://www.scopeofwork.net/) - Newsletter and community about manufacturing and engineering (formerly The Prepared).
-- [Talk - How to Bring Your Project from Idea to Reality](https://www.youtube.com/watch?v=bh4mrjsIwoo) - Mitch Altman's talk from The Next HOPE(2010). Alternate [video link](https://www.youtube.com/watch?v=Ynhm-4XMusE) from BruCon (2010).
+- [Talk - How to Bring Your Project from Idea to Reality](https://www.youtube.com/watch?v=bh4mrjsIwoo) - Mitch Altman's talk from The Next HOPE(2010).
 
 ## Components and Procurement
 
