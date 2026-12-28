@@ -94,7 +94,7 @@ Learn from what other people have built.
 - [Better IoT](https://iot.london/better-iot/) - Community-led principles and free assessment tool for designing better connected products.
 - [Checklist for PCB layout and schematic review](https://github.com/azonenberg/pcb-checklist) - An opensource design review checklist.
 - [Hardware Engineering Checklists](https://github.com/Westlake-Systems/hardware-checklists) - Checklists under CC BY 4.0 for schematic and layout review, board bring-up, EMC pre-scan, compliance readiness, EVT/DVT/PVT exit, and release to manufacturing.
-- [IPtorch](https://iptorch.com/freedom-to-operate-search) - Mechanical prior-art search and element-by-element claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+) for pre-production patent screening.
+- [IPtorch](https://iptorch.com/freedom-to-operate-search) - Mechanical prior-art search and element-by-element claim charts across 6.2M+ US utility grants (1976+) and EP publications (Dec 1978+) for pre-production patent screening.
 - [Norms to design PCB](https://www.aldeltatec.com/blog-diseno-con-normas-y-certificaciones/normas-pcb-y-electronica/) - List of industry standards for PCB.
 - [OSHW Certification](https://certification.oshwa.org/process.html) - Guide to self-certify a product as OSHWA-compliant open source hardware.
 
